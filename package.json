@@ -1,0 +1,11 @@
+{
+  "name": "screeps-world-script",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "upload": "node upload.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5"
+  }
+}
